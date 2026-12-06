@@ -505,20 +505,20 @@ a{color:inherit}
 @keyframes mfdrift{to{background-position:calc(var(--r) * 7px + var(--gap) * var(--n)) 0}}
 @media (prefers-reduced-motion:reduce){.mf-row{animation:none}}
 
-.ft{background:var(--ink);color:rgba(244,243,238,.72);border-top:1px solid rgba(244,243,238,.1);font-size:15px}
-.ft-top{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px;padding:clamp(56px,6vw,88px) var(--edge) clamp(48px,5vw,72px);border-bottom:1px solid rgba(244,243,238,.1)}
-.ft-about p{margin:0;max-width:34ch;line-height:1.6;color:rgba(244,243,238,.8)}
-.ft-col{display:flex;flex-direction:column;gap:14px}
-.ft-col h4{margin:0 0 6px;font:500 11px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:rgba(244,243,238,.45)}
-.ft-col a{color:var(--paper);text-decoration:none;transition:color .2s ease}.ft-col a:hover{color:#73D199}
-.ft-mark{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px);padding:clamp(48px,6vw,88px) var(--edge) 0}
-.ft-logo svg{display:block;width:clamp(56px,8vw,128px);height:auto}
-.ft-word{font:500 clamp(2.6rem,9.6vw,9.4rem)/.9 var(--f-sans);letter-spacing:-.055em;color:var(--paper);white-space:nowrap}
-.ft-ticks{height:14px;margin:0 var(--edge);background:repeating-linear-gradient(90deg,rgba(115,209,153,.55) 0 2px,transparent 2px 10px);-webkit-mask:linear-gradient(90deg,rgba(0,0,0,.08),#000);mask:linear-gradient(90deg,rgba(0,0,0,.08),#000);margin-top:28px}
-.ft-top-link{display:inline-flex;align-items:center;gap:8px;color:var(--paper);text-decoration:none}.ft-top-link svg{width:13px;height:13px;transition:transform .2s ease}.ft-top-link:hover{color:#73D199}.ft-top-link:hover svg{transform:translateY(-2px)}
-.ft-legal{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;padding:22px var(--edge) 32px;font:500 11px/1.6 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:rgba(244,243,238,.45)}
-@media (max-width:960px){.faq-wrap{grid-template-columns:1fr}.ft-top{grid-template-columns:1fr 1fr}.ft-about{grid-column:1/-1}}
-@media (max-width:520px){.ft-word{font-size:8.4vw}.ft-logo svg{width:40px}.cta2-act{flex-direction:column;align-items:center}}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:960px){.faq-wrap{grid-template-columns:1fr}}
+@media (max-width:520px){.cta2-act{flex-direction:column;align-items:center}}
 
 /* ── Home · 09 Mobile (phones are a first-class layout, not a squeezed desktop) ── */
 .mbar-wrap{display:contents}
@@ -1130,6 +1130,47 @@ a{color:inherit}
 <meta property="og:image:height" content="630">
 <meta name="twitter:title" content="Request a quote · NewCo Solutions">
 <script defer src="/_vercel/insights/script.js"></script>
+<style id="fx-footer">
+/* Footer v2 (Dec 2026): layout after resend.com's footer, NewCo tokens; buttons untouched */
+.fx-stage{position:relative;overflow:hidden;background:var(--ink)}
+.fx-word{display:block;width:100%;height:auto;margin-bottom:-1px}
+.fx-lit{opacity:0;transition:opacity .5s ease-out}
+.fx-stage.on .fx-lit{opacity:1}
+.fx-hz{position:relative;height:1px;background:linear-gradient(90deg,transparent,var(--line-2) 18%,rgba(115,209,153,.55) 50%,var(--line-2) 82%,transparent);transition:filter .5s ease-out}
+.fx-glow{position:relative;height:clamp(150px,18vw,240px);margin-top:-1px;background:radial-gradient(60% 100% at 50% 0,rgba(115,209,153,.20),rgba(115,209,153,.05) 45%,transparent 75%);transition:filter .5s ease-out}
+.fx-stage.on .fx-hz{filter:brightness(1.6)}.fx-stage.on .fx-glow{filter:brightness(1.35)}
+.fx-ticks{position:absolute;inset:0 var(--edge) auto;height:56px;background:repeating-linear-gradient(90deg,rgba(115,209,153,.55) 0 2px,transparent 2px 22px);-webkit-mask:linear-gradient(180deg,#000,transparent),radial-gradient(50% 100% at 50% 0,#000 30%,transparent 80%);-webkit-mask-composite:source-in;mask:linear-gradient(180deg,#000,transparent),radial-gradient(50% 100% at 50% 0,#000 30%,transparent 80%);mask-composite:intersect}
+.fx{position:relative;margin-top:calc(-1 * clamp(110px,13vw,180px));padding:0 var(--edge);color:var(--paper);font-family:var(--f-sans)}
+.fx a{color:inherit;text-decoration:none}
+.fx-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,2.85fr);gap:48px;max-width:1344px;margin:0 auto;padding-bottom:72px}
+.fx-id{display:flex;flex-direction:column;gap:22px}.fx-id>*{max-width:100%}
+.fx-brand{display:flex;align-items:center;gap:12px;font-weight:600;font-size:18px;letter-spacing:-.01em}
+.fx-brand svg{width:30px;height:auto}
+.fx-addr{margin:0;color:var(--text-2);font-size:13px;line-height:1.55}
+.fx-icons{display:flex;gap:10px}
+.fx-ic{display:grid;place-items:center;width:40px;height:40px;border-radius:999px;border:1px solid var(--line-2);color:var(--text-2);transition:color .2s,border-color .2s,background .2s}
+.fx-ic:hover{color:var(--paper);border-color:rgba(244,243,238,.4);background:rgba(244,243,238,.05)}
+.fx-ic svg{width:16px;height:16px}
+.fx-pill{align-self:flex-start;display:inline-flex;align-items:center;gap:9px;padding:8px 14px 8px 12px;border-radius:999px;background:rgba(244,243,238,.05);border:1px solid var(--line);font-size:12.5px}
+.fx-dot{position:relative;width:8px;height:8px;border-radius:50%;background:var(--green)}
+.fx-dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;background:var(--green);opacity:.35;animation:fxp 2.4s ease-out infinite}
+@keyframes fxp{0%{transform:scale(.5);opacity:.45}100%{transform:scale(1.6);opacity:0}}
+.fx-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.fx-col h3{margin:0 0 22px;font-weight:500;font-size:14px;color:var(--paper)}
+.fx-col ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.fx-col a{font-size:14px;color:var(--text-2);transition:color .15s}
+.fx-col a:hover{color:var(--paper)}
+.fx-col .m{font-family:var(--f-mono);font-size:13px;overflow-wrap:anywhere}
+.fx-col small{display:block;font-size:12px;color:var(--text-3);margin-top:1px}
+.fx-legal{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;max-width:1344px;margin:0 auto;padding:22px 0 28px;border-top:1px solid var(--line);font:11.5px/1.5 var(--f-mono);color:var(--text-3);letter-spacing:.02em}
+.fx-legal nav{display:flex;gap:22px;flex-wrap:wrap}
+.fx-legal a:hover{color:var(--paper)}
+.fx-legal svg{width:12px;height:12px;vertical-align:-1px;margin-left:4px}
+.fx a:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:6px}
+@media(max-width:1000px){.fx-grid{grid-template-columns:minmax(0,1fr)}.fx-id{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between}.fx-brand{flex-basis:100%}}
+@media(max-width:700px){.fx-cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 24px}.fx-reach{grid-column:1/-1}.fx-id{display:grid;justify-items:start}.fx-brand{flex-basis:auto}.fx-legal{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){.fx-dot::after{animation:none}}
+</style>
 </head>
 <body>
 
@@ -1247,17 +1288,81 @@ a{color:inherit}
 </section>
 </main>
 <!-- ── Footer ─────────────────────────────────────── -->
-<footer class="ft">
-  <div class="ft-top">
-    <div class="ft-about"><p>Equipment sourcing, supply and technology-support solutions for businesses, institutions and projects in Nigeria.</p></div>
-    <nav class="ft-col" aria-label="Supply areas"><h4>Supply areas</h4><a href="supply-areas.html#communications">Business communications</a><a href="supply-areas.html#cng">CNG equipment</a><a href="supply-areas.html#elevators">Elevators &amp; vertical transport</a><a href="supply-areas.html#solar">Solar energy</a><a href="supply-areas.html#tractors">Tractors</a></nav>
-    <nav class="ft-col" aria-label="Company"><h4>Company</h4><a href="about.html">About</a><a href="index.html#how">How we work</a><a href="partnerships.html">Partnerships</a><a href="contact.html">Contact</a></nav>
-    <nav class="ft-col" aria-label="Legal"><h4>Legal</h4><a href="privacy.html">Privacy notice</a></nav>
+<div class="fx-stage" id="fx-stage" aria-hidden="true">
+  <svg class="fx-word" id="fx-word" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax meet">
+    <defs>
+      <linearGradient id="fx-wf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F3EE" stop-opacity=".085"/><stop offset=".75" stop-color="#F4F3EE" stop-opacity=".035"/><stop offset="1" stop-color="#F4F3EE" stop-opacity="0"/></linearGradient>
+      <radialGradient id="fx-cg" class="fx-cur" cx="720" cy="150" r="260" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".12" stop-color="#C9F0D8" stop-opacity=".75"/><stop offset="1" stop-color="#73D199" stop-opacity="0"/></radialGradient>
+      <radialGradient id="fx-cw" class="fx-cur" cx="720" cy="150" r="560" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#73D199" stop-opacity=".9"/><stop offset=".3" stop-color="#73D199" stop-opacity=".18"/><stop offset="1" stop-color="#73D199" stop-opacity="0"/></radialGradient>
+      <radialGradient id="fx-cf" class="fx-cur" cx="720" cy="150" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#73D199" stop-opacity=".16"/><stop offset="1" stop-color="#73D199" stop-opacity="0"/></radialGradient>
+      <filter id="fx-gl" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur in="SourceGraphic" stdDeviation="2" result="b1"/><feGaussianBlur in="SourceGraphic" stdDeviation="14" result="b2"/><feMerge><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <path id="fx-wp" d="M101.3 372.0V73.8H160.9L281.0 298.0V73.8H331.9V372.0H270.8L152.3 154.0V372.0ZM462.7 377.0Q431.3 377.0 408.2 362.5Q385.0 348.0 372.5 321.6Q359.9 295.1 359.9 259.8Q359.9 224.5 372.5 198.1Q385.0 171.6 408.0 157.1Q430.9 142.6 461.5 142.6Q491.3 142.6 513.7 156.9Q536.0 171.2 548.4 198.1Q560.8 225.0 560.8 262.8V274.9H412.1Q413.3 304.3 427.0 319.2Q440.7 334.2 463.1 334.2Q497.2 334.2 506.6 303.1L558.0 306.4Q549.4 339.2 524.1 358.1Q498.8 377.0 462.7 377.0ZM412.1 238.8H509.0Q507.0 211.5 494.3 198.3Q481.5 185.1 461.5 185.1Q441.1 185.1 428.2 198.9Q415.2 212.8 412.1 238.8ZM629.2 372.0 566.0 147.7H617.4L658.2 311.1L700.1 147.7H744.1L786.4 311.1L827.2 147.7H878.6L815.5 372.0H763.7L722.1 221.6L680.9 372.0ZM1014.1 378.7Q976.0 378.7 947.0 360.0Q918.0 341.3 901.5 306.6Q885.0 272.0 885.0 223.3Q885.0 175.4 901.1 140.3Q917.2 105.3 946.2 86.1Q975.2 67.0 1014.5 67.0Q1067.8 67.0 1097.2 95.4Q1126.6 123.7 1135.6 174.6L1082.3 177.5Q1077.2 148.1 1060.3 131.3Q1043.5 114.5 1014.5 114.5Q979.2 114.5 958.4 143.9Q937.6 173.3 937.6 223.3Q937.6 273.7 958.6 302.4Q979.5 331.2 1014.1 331.2Q1045.0 331.2 1062.1 312.9Q1079.2 294.7 1083.9 262.8L1137.2 265.7Q1129.0 318.2 1097.8 348.4Q1066.6 378.7 1014.1 378.7ZM1251.9 377.0Q1220.9 377.0 1197.6 362.5Q1174.2 348.0 1161.5 321.8Q1148.7 295.5 1148.7 259.8Q1148.7 224.1 1161.5 197.9Q1174.2 171.6 1197.6 157.1Q1220.9 142.6 1251.9 142.6Q1282.9 142.6 1306.0 157.1Q1329.2 171.6 1341.9 197.9Q1354.7 224.1 1354.7 259.8Q1354.7 295.5 1341.9 321.8Q1329.2 348.0 1306.0 362.5Q1282.9 377.0 1251.9 377.0ZM1251.9 333.3Q1275.8 333.3 1289.2 314.0Q1302.5 294.7 1302.5 259.8Q1302.5 225.0 1289.2 205.6Q1275.8 186.3 1251.9 186.3Q1227.6 186.3 1214.2 205.6Q1200.9 225.0 1200.9 259.8Q1200.9 294.7 1214.2 314.0Q1227.6 333.3 1251.9 333.3Z"/>
+    </defs>
+    <use href="#fx-wp" fill="url(#fx-wf)"/>
+    <g class="fx-lit">
+      <use href="#fx-wp" fill="url(#fx-cf)"/>
+      <use href="#fx-wp" fill="none" stroke="url(#fx-cw)" stroke-width="1.5" filter="url(#fx-gl)"/>
+      <use href="#fx-wp" fill="none" stroke="url(#fx-cg)" stroke-width="2.5" filter="url(#fx-gl)"/>
+    </g>
+  </svg>
+  <div class="fx-hz"></div>
+  <div class="fx-glow"><div class="fx-ticks"></div></div>
+</div>
+<footer class="fx ft">
+  <div class="fx-grid">
+    <div class="fx-id">
+      <a class="fx-brand" href="/"><svg viewBox="0 -14 100 114" aria-hidden="true"><rect width="100" height="100" rx="10" fill="#22403F"/><rect x="47" y="-12" width="6" height="84" fill="#73D199"/></svg>NewCo Solutions</a>
+      <p class="fx-addr">Nigeria<br>Working across the country. Meetings by appointment.</p>
+      <div class="fx-icons">
+        <a class="fx-ic" href="mailto:info@newcosolutions.org" aria-label="Email info@newcosolutions.org" title="info@newcosolutions.org"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 6l9 7 9-7"/></svg></a>
+        <a class="fx-ic" href="tel:+2348025664466" aria-label="Call 0802 566 4466" title="0802 566 4466"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></a>
+        <a class="fx-ic" href="/request-a-quote" aria-label="Request a quote" title="Request a quote"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7M9 8h3"/></svg></a>
+        <a class="fx-ic" href="/contact" aria-label="Contact" title="Contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></a>
+      </div>
+      <span class="fx-pill"><span class="fx-dot"></span>We reply within 2 business days</span>
+    </div>
+    <div class="fx-cols">
+      <nav class="fx-col" aria-label="Supply areas"><h3>Supply areas</h3><ul>
+        <li><a href="/supply-areas#communications">Business communications</a></li>
+        <li><a href="/supply-areas#cng">CNG equipment</a></li>
+        <li><a href="/supply-areas#elevators">Elevators &amp; vertical transport</a></li>
+        <li><a href="/supply-areas#solar">Solar energy</a></li>
+        <li><a href="/supply-areas#tractors">Tractors</a></li>
+      </ul></nav>
+      <nav class="fx-col" aria-label="Company"><h3>Company</h3><ul>
+        <li><a href="/about">About</a></li>
+        <li><a href="/#how">How we work</a></li>
+        <li><a href="/partnerships">Partnerships</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul></nav>
+      <nav class="fx-col" aria-label="Work with us"><h3>Work with us</h3><ul>
+        <li><a href="/request-a-quote">Request a quote</a></li>
+        <li><a href="/partnerships#partner-form">Partner enquiry</a></li>
+        <li><a href="/contact">Send a message</a></li>
+      </ul></nav>
+      <div class="fx-col fx-reach"><h3>Reach us</h3><ul>
+        <li><a class="m" href="mailto:info@newcosolutions.org">info@newcosolutions.org</a><small>General enquiries</small></li>
+        <li><a class="m" href="mailto:sales@newcosolutions.org">sales@newcosolutions.org</a><small>Quotes and buying</small></li>
+        <li><a class="m" href="tel:+2348025664466">0802 566 4466</a><small>Main line</small></li>
+        <li><a class="m" href="tel:+2348133657572">0813 365 7572</a><small>Second line</small></li>
+      </ul></div>
+    </div>
   </div>
-  <div class="ft-mark"><span class="ft-logo"><svg viewBox="0 -14 100 114" aria-hidden="true"><rect x="0" y="0" width="100" height="100" rx="10" fill="#22403F"/><rect x="47" y="-12" width="6" height="84" fill="#73D199"/></svg></span><span class="ft-word">NewCo Solutions</span></div>
-  <div class="ft-ticks" aria-hidden="true"></div>
-  <div class="ft-legal"><span>NEWCO SOLUTION LTD · RC 9826940 · A private company limited by shares, incorporated in Nigeria</span><span>© 2026 NEWCO SOLUTION LTD</span><a class="ft-top-link" href="#main">Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 20V5"/><path d="m6 11 6-6 6 6"/></svg></a></div>
+  <div class="fx-legal">
+    <span>NEWCO SOLUTION LTD · RC 9826940 · A private company limited by shares, incorporated in Nigeria</span>
+    <nav aria-label="Legal"><span>© 2026 NEWCO SOLUTION LTD</span><a href="/privacy">Privacy notice</a><a href="#main">Back to top<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg></a></nav>
+  </div>
 </footer>
+<script>
+{
+  const st=document.getElementById('fx-stage'),w=document.getElementById('fx-word'),gs=w.querySelectorAll('.fx-cur');
+  let tx=720,ty=150,x=720,y=150,raf=0;
+  const tick=()=>{x+=(tx-x)*.18;y+=(ty-y)*.18;gs.forEach(g=>{g.setAttribute('cx',x.toFixed(1));g.setAttribute('cy',y.toFixed(1))});raf=(Math.abs(tx-x)+Math.abs(ty-y)>.3)?requestAnimationFrame(tick):0;};
+  const mv=e=>{const r=w.getBoundingClientRect(),s=1440/r.width;tx=(e.clientX-r.left)*s;ty=300-(r.bottom-e.clientY)*s;st.classList.add('on');if(!raf)raf=requestAnimationFrame(tick);};
+  st.addEventListener('pointermove',mv);st.addEventListener('pointerdown',mv);
+  st.addEventListener('pointerleave',()=>st.classList.remove('on'));
+}
+</script>
 
 
 
