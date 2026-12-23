@@ -6,11 +6,12 @@ const DOMAIN = 'newcosolutions.org';
 const FROM_SITE = `NewCo Solutions Website <website@${DOMAIN}>`;
 const FROM_REPLY = `NewCo Solutions <info@${DOMAIN}>`;
 const FORMS = {
-  quote:   { to: `sales@${DOMAIN}`,        label: 'Quote request',   thanks: 'Thank you for your enquiry. We have received it and will reply within 2 business days. If we need anything else, we will ask before verification starts.' },
+  quote:   { to: `sales@${DOMAIN}`,        label: 'Quote request',   thanks: 'Thank you for your enquiry. We have received it and will reply within 2 business days. If anything is missing, we will ask.' },
+  project: { to: `sales@${DOMAIN}`,        label: 'Project enquiry', thanks: 'Thank you for telling us about your project. We will read it and reply within 2 business days with questions or next steps.' },
   contact: { to: `info@${DOMAIN}`,         label: 'Website message', thanks: 'Thank you for your message. We have received it and will reply within 2 business days.' },
-  partner: { to: `partnerships@${DOMAIN}`, label: 'Partner enquiry', thanks: 'Thank you for your partner enquiry. We read every enquiry against our supply areas and will reply within 2 business days.' },
+  partner: { to: `partnerships@${DOMAIN}`, label: 'Partner enquiry', thanks: 'Thank you for your partner enquiry. We read every proposal and will reply within 2 business days.' },
 };
-const FILE_OK = /\.(pdf|docx|xlsx|jpe?g)$/i, FILE_MAX = 4 * 1024 * 1024;
+const FILE_OK = /\.(pdf|docx?|xlsx?|csv|jpe?g|png)$/i, FILE_MAX = 4 * 1024 * 1024;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
 

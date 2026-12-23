@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.newcosolutions.org/</loc></url>
-  <url><loc>https://www.newcosolutions.org/about</loc></url>
-  <url><loc>https://www.newcosolutions.org/supply-areas</loc></url>
+  <url><loc>https://www.newcosolutions.org/solutions</loc></url>
+  <url><loc>https://www.newcosolutions.org/solutions/real-estate</loc></url>
+  <url><loc>https://www.newcosolutions.org/solutions/power-energy</loc></url>
+  <url><loc>https://www.newcosolutions.org/solutions/building-infrastructure</loc></url>
+  <url><loc>https://www.newcosolutions.org/solutions/communications-security</loc></url>
+  <url><loc>https://www.newcosolutions.org/solutions/agriculture</loc></url>
+  <url><loc>https://www.newcosolutions.org/solutions/mobility-cng</loc></url>
+  <url><loc>https://www.newcosolutions.org/products</loc></url>
+  <url><loc>https://www.newcosolutions.org/products/tiles</loc></url>
   <url><loc>https://www.newcosolutions.org/partnerships</loc></url>
+  <url><loc>https://www.newcosolutions.org/about</loc></url>
   <url><loc>https://www.newcosolutions.org/contact</loc></url>
   <url><loc>https://www.newcosolutions.org/request-a-quote</loc></url>
   <url><loc>https://www.newcosolutions.org/privacy</loc></url>

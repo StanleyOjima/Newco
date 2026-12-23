@@ -11,5 +11,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/supply-areas",
+      "destination": "/solutions",
+      "permanent": true
+    },
+    {
+      "source": "/enquiry",
+      "destination": "/request-a-quote",
+      "permanent": false
+    }
   ]
 }
