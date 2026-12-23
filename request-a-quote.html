@@ -1995,7 +1995,7 @@ a{color:inherit}
   if(ty==='product'||it)f.querySelector('[name=type][data-k=product]').checked=true;
   if(k&&AREA[k]){var r=f.querySelector('[name=area][data-k="'+k+'"]');if(r)r.checked=true}
   if(it){var L=it.split('|').filter(Boolean).slice(0,40);ta.value=L.map(function(x){return x.slice(0,120)+' · quantity: '}).join('\n');
-    var g=L.map(function(x){return /radio/i.test(x)?'comms':/tile|golden|door|elevator|electrical/i.test(x)?'building':/solar/i.test(x)?'power':/cng/i.test(x)?'cng':/tractor/i.test(x)?'agric':'other'});
+    var g=L.map(function(x){return /radio/i.test(x)?'comms':/tile|golden|door|elevator|lift|landing/i.test(x)?'building':/solar/i.test(x)?'power':/cng/i.test(x)?'cng':/tractor|lovol/i.test(x)?'agric':'other'});
     if(!val('area')&&g.every(function(x){return x===g[0]}))f.querySelector('[name=area][data-k="'+g[0]+'"]').checked=true;
     ta.rows=Math.min(14,Math.max(6,L.length+1))}
   area();
